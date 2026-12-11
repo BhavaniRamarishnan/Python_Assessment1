@@ -1,5 +1,3 @@
-﻿# Feature Analysis README
-
 ## Setup
 1. Activate `.venv`
 2. Install packages (`numpy`, `pandas`, `matplotlib`, `jupyter`)
