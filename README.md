@@ -1,14 +1,12 @@
-# Python Assessment 1
+﻿# Main Branch README
 
-## Setup Steps
-1. Activate virtual environment (`.venv\Scripts\Activate.ps1`).
-2. Install packages (`pip install numpy pandas matplotlib jupyter`).
-3. Keep `employees.csv` and `departments.csv` inside `data/`.
-4. Run `notebooks/analysis.ipynb` and export to `src/analysis.py`.
+## Setup
+1. Activate `.venv`
+2. Install packages (`numpy`, `pandas`, `matplotlib`, `jupyter`)
 
-## Summary of Findings
-1. Employee data was cleaned and filtered for high earners.
-2. Finance had the highest average salary and IT had more employees.
-3. Merging data showed Marketing had no assigned employees.
-4. Charts showed salary spread and department budget differences.
-5. NumPy marks analysis gave student averages, subject averages, and weighted scores.
+## Findings Summary
+1. Grouped employee salary by department.
+2. Finance had the highest average salary.
+3. Outer merge showed departments with no employees.
+4. Saved `dept_salary.png` bar chart.
+5. Used NumPy for average and grace marks.
